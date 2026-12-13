@@ -1,0 +1,27 @@
+{
+  "name": "テンニュウテンシュツ｜転入・転出の手続きチェックリスト",
+  "short_name": "テンニュウテンシュツ",
+  "description": "ケース：転入／転出、氏名・学年・組・日付（転入日・最終登校日）、相手の学校（名前・住所・電話）、理由（転居・その他）、保護者の連絡先メモ。手続き：転入・転出それぞれのひな形（項目・担当＝担任／教務／事務／養護／学年主任／管理職・日付からの何",
+  "id": "/tennyuu-tenshutsu/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0284c7",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
